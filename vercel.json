@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/notes", "destination": "/notes/index.html" },
+    { "source": "/notes/data-analytics", "destination": "/notes/data-analytics/index.html" },
+    { "source": "/notes/data-science", "destination": "/notes/data-science/index.html" },
+    { "source": "/(.*)", "destination": "/" }
+  ]
+}
