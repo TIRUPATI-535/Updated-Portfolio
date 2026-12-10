@@ -10,7 +10,7 @@ import { semesters } from "../src/data/notes.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(__dirname, "..", "dist");
-const SITE = "https://your-portfolio-url.vercel.app"; // TODO: replace with your live website link after you deploy
+const SITE = "https://tirupati-535.github.io/Updated-Portfolio"; // TODO: replace with your live website link after you deploy
 
 const template = fs.readFileSync(path.join(DIST, "index.html"), "utf8");
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");

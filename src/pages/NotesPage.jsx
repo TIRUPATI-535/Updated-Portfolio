@@ -91,7 +91,7 @@ export default function NotesPage() {
 
   // ── SEO: dynamic title/canonical (per-semester deep links) + JSON-LD ──────
   // TODO: replace SITE_URL with your live website link after you deploy.
-  const SITE_URL = "https://your-portfolio-url.vercel.app";
+  const SITE_URL = "https://tirupati-535.github.io/Updated-Portfolio";
   const seo = useMemo(() => {
     const sem = semesters.find((s) => s.slug === semester);
     const path = sem ? `/notes/${sem.slug}` : "/notes";
@@ -231,7 +231,7 @@ export default function NotesPage() {
               {/* Decorative background banner image (SVG, self-contained) */}
               <div
                 className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-center opacity-40"
-                style={{ backgroundImage: "url('/gyaanvault-banner.svg')" }}
+                style={{ backgroundImage: `url('${import.meta.env.BASE_URL}gyaanvault-banner.svg')` }}
                 aria-hidden="true"
               />
               {/* Readability overlay + glow so the banner never fights the text */}

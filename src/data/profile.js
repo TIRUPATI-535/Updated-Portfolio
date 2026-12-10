@@ -19,8 +19,8 @@ export const profile = {
   phone: "+91 9404835807",
   // Web3Forms access key — contact form messages are delivered to the email above.
   web3formsKey: "a4bfe14b-d6af-4298-a385-7b40d77d7472",
-  resumeUrl: "/resumes/Tirupati-Kundagir-Data-Analyst.pdf",
-  photo: "/profile.jpg",
+  resumeUrl: `${import.meta.env.BASE_URL}resumes/Tirupati-Kundagir-Data-Analyst.pdf`,
+  photo: `${import.meta.env.BASE_URL}profile.jpg`,
 
   // ---- Social links ----
   socials: {

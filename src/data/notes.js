@@ -9,7 +9,7 @@
 // ============================================================================
 
 // Shorthand for a file in /public/study-material/.
-export const sm = (file) => ({ available: true, url: `/study-material/${file}` });
+export const sm = (file) => ({ available: true, url: `${import.meta.env?.BASE_URL ?? "/"}study-material/${file}` });
 
 // Every subject gets the same resource shape.
 function resources(overrides = {}) {
